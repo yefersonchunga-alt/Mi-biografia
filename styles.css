@@ -1,0 +1,133 @@
+/* 
+negro #000000
+azul #001f36
+mar #1c5560
+verde#79ae92
+amarillo #fbffcd
+*/
+body {
+    background-color: #79ae92;
+    font-family: opensans, sans-serif;
+}
+header {
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding-inline: 50px;
+}
+nav{
+    display: flex;
+    gap: 30px;
+
+}
+a {
+    transition: all 0.3s ease;
+}
+a:hover {
+    color: #001f36;
+    font-weight: bold;
+    font-family: host grotesk, sans-serif;
+}
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+
+}
+.bie{
+    font-family: host grotesk, sans-serif;
+    color: #000000;
+}    
+.card {
+    background-color: #fbffcd;
+    color: #000000;
+    padding: 20px;
+    margin: 0 auto;
+    border-radius: 15px;
+    width: 700px;
+}
+.card:hover {
+    background-color: #fbffcd;
+    color: #000000;
+    padding: 20px;
+    margin: 0 auto;
+    border-radius: 15px;
+    width: 700px;
+    transform: scale(1.01);
+    box-shadow: 0 8px 8px #001f36
+}
+#mi-foto {
+    max-width: 400px;
+}
+#mi-foto img {
+    width: 400px;
+}
+#mi-biografia {
+    background-color: #fbffcd;
+}
+#mis-comidas-favoritas {
+    background-color: #fbffcd;
+}
+#mis-videojuegos-favoritos{
+    background-color: #fbffcd;1
+}
+footer {
+    background: linear-gradient(135deg, #001f36, #436850);
+    color: white;
+    padding: 35px 50px 15px;
+    font-family: "Host Grotesk", sans-serif;
+    margin-top: 40px;
+    border-radius: 50px 50px 0 0;
+}
+
+.footer-superior {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    max-width: 700px;
+    margin: auto;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #ffffff55;
+}
+
+footer h3 {
+    color: #fff8c9;
+    font-size: 24px;
+}
+
+footer a {
+    color: #fff8c9;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+#derechos {
+    max-width: 700px;
+    margin: 20px auto 0;
+    text-align: right;
+}
+
+#derechos a {
+    background: #fff8c9;
+    color: #12372a;
+    padding: 8px 14px;
+    border-radius: 20px;
+    display: inline-block;
+}
+
+@media (max-width: 700px) {
+    .footer-superior {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #derechos {
+        text-align: center;
+    }
+}
